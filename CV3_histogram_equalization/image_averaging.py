@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-from PIL.ImageOps import grayscale
+
 
 A = plt.imread("images/lena_gray.gif")[:, :, :3]  # Use only RGB channel [H,W,3]
 #Convert from in integer to floating image

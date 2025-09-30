@@ -8,7 +8,7 @@ def read_image(img_path):
     if gray.max() > 1:  # Uint8 image
         gray = np.uint8(gray)
     else:  # Float image
-        gray = np.uint8(gray / 255.)
+                gray = np.uint8(gray * 255)
     return gray
 
 def create_histogram(img):
@@ -32,7 +32,7 @@ def create_lookup_table(cum_hist, img):
         if cum_hist[k] == 0:
             lut[k] = 0
         else:
-            lut[k] = int(round(cum_hist[k] / n * (255)))
+                        lut[k] = int(round(cum_hist[k] / n * 255))
     return lut
 
 def image_equalization(img, lut):

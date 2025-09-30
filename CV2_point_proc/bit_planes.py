@@ -1,5 +1,4 @@
 import matplotlib.pyplot as plt
-import cv2
 from CV2_point_proc.read_image_rgb import read_image_rgb
 
 def show_bit_planes_gray(image_path):
